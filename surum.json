@@ -1,7 +1,7 @@
 {
-  "surum": "1.2",
-  "kod": 120,
-  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Satranc/releases/download/v1.2/Dolphin-Satranc-1.2.apk",
-  "sha256": "ddadc741aff3dd36ab49093d6f899f1bb32a7b6bd42f5d849c21d40d8fc4465d",
-  "notlar": "2D tahtada taşlar artık düz, kontürlü 2D simgelerle çiziliyor; renkler seçili taş takımından geliyor."
+  "surum": "1.3",
+  "kod": 130,
+  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Satranc/releases/download/v1.3/Dolphin-Satranc-1.3.apk",
+  "sha256": "ed5d2007c1b70e9c4e8986b6c89b4e7f540147a987ebcd9a191df01476db03c8",
+  "notlar": "Yeni: Satranç nasıl oynanır rehberi (kurallar, taşlar, rok, açılışlar ve gambitler, ünlü matlar, taktikler, tarihçe, sözlük). Alttaki gezinme tuşları artık sayfaların en altındaki butonları örtmüyor."
 }
